@@ -1,0 +1,14 @@
+id: req-t1046
+name: T1046 Network Service Discovery Setup
+description: Starts a hidden local network service bound to localhost on an unusual port.
+tactic: discovery
+technique_id: T1046
+technique_name: Network Service Discovery
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/Disc_Repo; git clone https://github.com/hacktifytechnologies/Discovery.git /tmp/Disc_Repo; chmod +x /tmp/Disc_Repo/T1046-Network_Service_Discovery/setup.sh; /tmp/Disc_Repo/T1046-Network_Service_Discovery/setup.sh
+  payloads: []
+  parsers: []
