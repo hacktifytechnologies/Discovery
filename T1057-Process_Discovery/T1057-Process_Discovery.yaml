@@ -1,0 +1,14 @@
+id: req-t1057
+name: T1057 Process Discovery Setup
+description: Executes a background process masquerading as a kernel worker thread containing the flag in its arguments.
+tactic: discovery
+technique_id: T1057
+technique_name: Process Discovery
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/Disc_Repo; git clone https://github.com/hacktifytechnologies/Discovery.git /tmp/Disc_Repo; chmod +x /tmp/Disc_Repo/T1057-Process_Discovery/setup.sh; /tmp/Disc_Repo/T1057-Process_Discovery/setup.sh
+  payloads: []
+  parsers: []
