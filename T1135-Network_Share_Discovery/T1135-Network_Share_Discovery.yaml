@@ -1,0 +1,14 @@
+id: req-t1135
+name: T1135 Network Share Discovery Setup
+description: Creates a hidden SMB share containing infrastructure secrets.
+tactic: discovery
+technique_id: T1135
+technique_name: Network Share Discovery
+sub_technique: 
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\Disc_Repo"){Remove-Item -Recurse -Force "$env:TEMP\Disc_Repo"}; git clone https://github.com/hacktifytechnologies/Discovery.git "$env:TEMP\Disc_Repo"; & "$env:TEMP\Disc_Repo\T1135-Network_Share_Discovery\setup.ps1"
+  payloads: []
+  parsers: []
