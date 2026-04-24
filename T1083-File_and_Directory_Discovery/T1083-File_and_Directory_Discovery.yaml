@@ -1,0 +1,14 @@
+id: req-t1083
+name: T1083 File and Directory Discovery Setup
+description: Buries a sensitive configuration file deep within a hidden web directory tree.
+tactic: discovery
+technique_id: T1083
+technique_name: File and Directory Discovery
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/Disc_Repo; git clone https://github.com/hacktifytechnologies/Discovery.git /tmp/Disc_Repo; chmod +x /tmp/Disc_Repo/T1083-File_and_Directory_Discovery/setup.sh; /tmp/Disc_Repo/T1083-File_and_Directory_Discovery/setup.sh
+  payloads: []
+  parsers: []
