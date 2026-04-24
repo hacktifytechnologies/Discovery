@@ -1,0 +1,14 @@
+id: req-t1082
+name: T1082 System Information Discovery Setup
+description: Generates a custom corporate system profile file detailing host information.
+tactic: discovery
+technique_id: T1082
+technique_name: System Information Discovery
+sub_technique: 
+tag: mitre
+executors:
+- name: sh
+  platform: linux
+  command: rm -rf /tmp/Disc_Repo; git clone https://github.com/hacktifytechnologies/Discovery.git /tmp/Disc_Repo; chmod +x /tmp/Disc_Repo/T1082-System_Information_Discovery/setup.sh; /tmp/Disc_Repo/T1082-System_Information_Discovery/setup.sh
+  payloads: []
+  parsers: []
