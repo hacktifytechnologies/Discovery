@@ -1,0 +1,14 @@
+id: req-t1087-001
+name: T1087.001 Local Account Discovery Setup
+description: Creates a hidden rogue local administrator account with the flag in its description.
+tactic: discovery
+technique_id: T1087.001
+technique_name: Account Discovery
+sub_technique: Local Account
+tag: mitre
+executors:
+- name: psh
+  platform: windows
+  command: if(Test-Path "$env:TEMP\Disc_Repo"){Remove-Item -Recurse -Force "$env:TEMP\Disc_Repo"}; git clone https://github.com/hacktifytechnologies/Discovery.git "$env:TEMP\Disc_Repo"; & "$env:TEMP\Disc_Repo\T1087.001-Local_Account\setup.ps1"
+  payloads: []
+  parsers: []
